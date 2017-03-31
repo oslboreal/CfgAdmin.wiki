@@ -7,5 +7,7 @@
 
 `if(objetoDeConfiguracion.getState())`
 `{`
+
   `std::cout << "Configuracion abierta correctamente" << endl;`
+
 `}`
